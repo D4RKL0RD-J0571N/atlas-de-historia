@@ -1,0 +1,6 @@
+{
+  "name": "Atlas de Historia",
+  "description": "Taller personal de escritura y worldbuilding para construir historias complejas con canon controlado, cronología, mapas esquemáticos, coherencia y asistencia editorial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
