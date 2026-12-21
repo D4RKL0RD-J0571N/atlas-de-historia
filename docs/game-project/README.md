@@ -7,14 +7,15 @@ This folder is the human-approved planning and development handoff for a separat
 ## Read order for Antigravity
 
 1. [`FIRST_RUN_PROMPT.md`](FIRST_RUN_PROMPT.md) — pasteable first prompt, starting with safe Git clones.
-2. [`ANTIGRAVITY_START_HERE.md`](ANTIGRAVITY_START_HERE.md) — operating brief and first task.
-3. [`WORKING_RULES.md`](WORKING_RULES.md) — required human-in-the-loop development rules.
-4. [`PROJECT_BRIEF.md`](PROJECT_BRIEF.md) — game identity, player experience, and current scope.
-5. [`CANON_AND_OPEN_QUESTIONS.md`](CANON_AND_OPEN_QUESTIONS.md) — confirmed story anchors versus unresolved material.
-6. [`PROTOTYPE_ADAPTATION.md`](PROTOTYPE_ADAPTATION.md) — how to evaluate and adapt Survival-Sandbox for Unity.
-7. [`DEVELOPMENT_CHECKLIST.md`](DEVELOPMENT_CHECKLIST.md) — milestones, acceptance criteria, and stop gates.
-8. [`DECISIONS.md`](DECISIONS.md) — decisions already made and items that remain open.
-9. [`../reference-library/00-registry.md`](../reference-library/00-registry.md) and [`../reference-library/01-analysis-method.md`](../reference-library/01-analysis-method.md) — research library protocol. Use only when a task explicitly calls for reference analysis.
+2. [`CHATGPT_WEB_HANDOFF_PROMPT.md`](CHATGPT_WEB_HANDOFF_PROMPT.md) — portable context for a normal ChatGPT web conversation.
+3. [`ANTIGRAVITY_START_HERE.md`](ANTIGRAVITY_START_HERE.md) — operating brief and first task.
+4. [`WORKING_RULES.md`](WORKING_RULES.md) — required human-in-the-loop development rules.
+5. [`PROJECT_BRIEF.md`](PROJECT_BRIEF.md) — game identity, player experience, and current scope.
+6. [`CANON_AND_OPEN_QUESTIONS.md`](CANON_AND_OPEN_QUESTIONS.md) — confirmed story anchors versus unresolved material.
+7. [`PROTOTYPE_ADAPTATION.md`](PROTOTYPE_ADAPTATION.md) — how to evaluate and adapt Survival-Sandbox for Unity.
+8. [`DEVELOPMENT_CHECKLIST.md`](DEVELOPMENT_CHECKLIST.md) — milestones, acceptance criteria, and stop gates.
+9. [`DECISIONS.md`](DECISIONS.md) — decisions already made and items that remain open.
+10. [`../reference-library/00-registry.md`](../reference-library/00-registry.md) and [`../reference-library/01-analysis-method.md`](../reference-library/01-analysis-method.md) — research library protocol. Use only when a task explicitly calls for reference analysis.
 
 ## Document authority
 
